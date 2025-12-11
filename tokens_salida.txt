@@ -1,0 +1,8 @@
+Palabra Original	Separacion Silabica
+autonomia	au-to-no-mia
+murcielago	mur-cie-la-go
+teatro	te-a-tro
+ahorro	a-ho-rro
+computadora	com-pu-ta-do-ra
+ciencia	cien-cia
+cancion	can-cion
